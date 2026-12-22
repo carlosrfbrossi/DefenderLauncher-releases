@@ -1,7 +1,7 @@
 {
-  "versionCode": 29,
-  "versionName": "0.29",
-  "apk": "https://github.com/carlosrfbrossi/DefenderLauncher-releases/releases/download/v0.29/PainelAuto-0.29.apk",
-  "sha256": "9c91c73b702310631fd7e60d1c4f4a23af674c97ba50646e1bcb94cf126ac3b5",
-  "novidades": "Atualização pela internet, direto da central."
+  "versionCode": 30,
+  "versionName": "0.30",
+  "apk": "https://github.com/carlosrfbrossi/DefenderLauncher-releases/releases/download/v0.30/PainelAuto-0.30.apk",
+  "sha256": "6dc276a5df580e467097dc70e71bb7e68024846c7a7c6d92827e69df917d5fd3",
+  "novidades": "Controle do volume próprio da central (FYT/SYU). Em teste."
 }
