@@ -1,7 +1,7 @@
 {
-  "versionCode": 33,
-  "versionName": "0.33",
-  "apk": "https://github.com/carlosrfbrossi/DefenderLauncher-releases/releases/download/v0.33/OverlanderLauncher-0.33.apk",
-  "sha256": "34f0b0323291b04ab374377072db0a398552a69fde74f3c04e9bdc394c124516",
-  "novidades": "Novo nome: Overlander Launcher. Deslize o lado direito para ver a tela de Mídia. Diagnóstico com teste do mapa em janela."
+  "versionCode": 34,
+  "versionName": "0.34",
+  "apk": "https://github.com/carlosrfbrossi/DefenderLauncher-releases/releases/download/v0.34/OverlanderLauncher-0.34.apk",
+  "sha256": "896abcdf9af8085a0fc6defb9b8233a8fc4bcdfe52a1b881810a0a4de888ebd8",
+  "novidades": "Nova visão Navegação: o mapa abre no lado direito, com troca entre Waze, Maps e outros. Rádio na tela de Mídia. Botões da Mídia menores."
 }
