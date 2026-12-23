@@ -1,7 +1,7 @@
 {
-  "versionCode": 35,
-  "versionName": "0.35",
-  "apk": "https://github.com/carlosrfbrossi/DefenderLauncher-releases/releases/download/v0.35/OverlanderLauncher-0.35.apk",
-  "sha256": "83159c6cda0d25910415cc2635fc12286f399e889e148bef380559cef812c006",
-  "novidades": "O mapa ganhou uma moldura igual à do volume. Apps de vídeo não aparecem mais na escolha do mapa. Feche o Waze e o Maps uma vez depois de atualizar."
+  "versionCode": 36,
+  "versionName": "0.36",
+  "apk": "https://github.com/carlosrfbrossi/DefenderLauncher-releases/releases/download/v0.36/OverlanderLauncher-0.36.apk",
+  "sha256": "564130e3cd30fb0630be449d1d390423e04a637caa9fd2bdefe01bd46f6e03f9",
+  "novidades": "Botões da Mídia menores. O Diagnóstico mostra os avisos do Radarbot, para preparar os alertas de radar no painel."
 }
