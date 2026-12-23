@@ -1,7 +1,7 @@
 {
-  "versionCode": 32,
-  "versionName": "0.32",
-  "apk": "https://github.com/carlosrfbrossi/DefenderLauncher-releases/releases/download/v0.32/PainelAuto-0.32.apk",
-  "sha256": "8aa5979658d6e70b03febf4982657dc9ef3637e4720fd77592d4f961aadbc6d4",
-  "novidades": "Ícones do Car Link e de Definições sem fundo e sem moldura."
+  "versionCode": 33,
+  "versionName": "0.33",
+  "apk": "https://github.com/carlosrfbrossi/DefenderLauncher-releases/releases/download/v0.33/OverlanderLauncher-0.33.apk",
+  "sha256": "34f0b0323291b04ab374377072db0a398552a69fde74f3c04e9bdc394c124516",
+  "novidades": "Novo nome: Overlander Launcher. Deslize o lado direito para ver a tela de Mídia. Diagnóstico com teste do mapa em janela."
 }
