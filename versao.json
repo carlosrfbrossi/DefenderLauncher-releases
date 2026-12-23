@@ -1,7 +1,7 @@
 {
-  "versionCode": 34,
-  "versionName": "0.34",
-  "apk": "https://github.com/carlosrfbrossi/DefenderLauncher-releases/releases/download/v0.34/OverlanderLauncher-0.34.apk",
-  "sha256": "896abcdf9af8085a0fc6defb9b8233a8fc4bcdfe52a1b881810a0a4de888ebd8",
-  "novidades": "Nova visão Navegação: o mapa abre no lado direito, com troca entre Waze, Maps e outros. Rádio na tela de Mídia. Botões da Mídia menores."
+  "versionCode": 35,
+  "versionName": "0.35",
+  "apk": "https://github.com/carlosrfbrossi/DefenderLauncher-releases/releases/download/v0.35/OverlanderLauncher-0.35.apk",
+  "sha256": "83159c6cda0d25910415cc2635fc12286f399e889e148bef380559cef812c006",
+  "novidades": "O mapa ganhou uma moldura igual à do volume. Apps de vídeo não aparecem mais na escolha do mapa. Feche o Waze e o Maps uma vez depois de atualizar."
 }
