@@ -1,7 +1,7 @@
 {
-  "versionCode": 31,
-  "versionName": "0.31",
-  "apk": "https://github.com/carlosrfbrossi/DefenderLauncher-releases/releases/download/v0.31/PainelAuto-0.31.apk",
-  "sha256": "8b8e2fcd547fbfd682587545deb6479b79b9a4bc01b693117fc7910b8f7438bb",
-  "novidades": "Textos mais visíveis de dia, atalhos maiores e sem fundo, GPS que se recupera sozinho e pontos cardeais na bússola."
+  "versionCode": 32,
+  "versionName": "0.32",
+  "apk": "https://github.com/carlosrfbrossi/DefenderLauncher-releases/releases/download/v0.32/PainelAuto-0.32.apk",
+  "sha256": "8aa5979658d6e70b03febf4982657dc9ef3637e4720fd77592d4f961aadbc6d4",
+  "novidades": "Ícones do Car Link e de Definições sem fundo e sem moldura."
 }
