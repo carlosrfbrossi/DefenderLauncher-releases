@@ -1,7 +1,7 @@
 {
-  "versionCode": 36,
-  "versionName": "0.36",
-  "apk": "https://github.com/carlosrfbrossi/DefenderLauncher-releases/releases/download/v0.36/OverlanderLauncher-0.36.apk",
-  "sha256": "564130e3cd30fb0630be449d1d390423e04a637caa9fd2bdefe01bd46f6e03f9",
-  "novidades": "Botões da Mídia menores. O Diagnóstico mostra os avisos do Radarbot, para preparar os alertas de radar no painel."
+  "versionCode": 37,
+  "versionName": "0.37",
+  "apk": "https://github.com/carlosrfbrossi/DefenderLauncher-releases/releases/download/v0.37/OverlanderLauncher-0.37.apk",
+  "sha256": "24496977b3e64bb96963eb79547c988a328f9eca2a6e423960cd1f3011cd11d2",
+  "novidades": "Alerta de radar do Radarbot no card de velocidade. O rádio e a música continuam na tela de Mídia ao abrir outro app. Letras mais firmes para ler com sol."
 }
