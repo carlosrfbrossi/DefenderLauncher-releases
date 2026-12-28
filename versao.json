@@ -1,7 +1,7 @@
 {
-  "versionCode": 37,
-  "versionName": "0.37",
-  "apk": "https://github.com/carlosrfbrossi/DefenderLauncher-releases/releases/download/v0.37/OverlanderLauncher-0.37.apk",
-  "sha256": "24496977b3e64bb96963eb79547c988a328f9eca2a6e423960cd1f3011cd11d2",
-  "novidades": "Alerta de radar do Radarbot no card de velocidade. O rádio e a música continuam na tela de Mídia ao abrir outro app. Letras mais firmes para ler com sol."
+  "versionCode": 38,
+  "versionName": "0.38",
+  "apk": "https://github.com/carlosrfbrossi/DefenderLauncher-releases/releases/download/v0.38/OverlanderLauncher-0.38.apk",
+  "sha256": "72e22914000103ebd166ad1d956c68a142346a87c35b7e06c0ef1d6735e352f3",
+  "novidades": "A placa do radar fica na tela até o fim do alerta, com a distância diminuindo conforme o carro anda. O Diagnóstico guarda os últimos avisos e as trocas de som mesmo com a central desligada."
 }
