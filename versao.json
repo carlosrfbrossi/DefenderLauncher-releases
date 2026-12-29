@@ -1,7 +1,7 @@
 {
-  "versionCode": 38,
-  "versionName": "0.38",
-  "apk": "https://github.com/carlosrfbrossi/DefenderLauncher-releases/releases/download/v0.38/OverlanderLauncher-0.38.apk",
-  "sha256": "72e22914000103ebd166ad1d956c68a142346a87c35b7e06c0ef1d6735e352f3",
-  "novidades": "A placa do radar fica na tela até o fim do alerta, com a distância diminuindo conforme o carro anda. O Diagnóstico guarda os últimos avisos e as trocas de som mesmo com a central desligada."
+  "versionCode": 39,
+  "versionName": "0.39",
+  "apk": "https://github.com/carlosrfbrossi/DefenderLauncher-releases/releases/download/v0.39/OverlanderLauncher-0.39.apk",
+  "sha256": "e4b123e88e25241039ca273ac205f9ad6f4920124bb655b9710043ed8f5c12ea",
+  "novidades": "A velocidade fica sempre no centro, com a placa do radar no canto. Na Mídia, os botões trocam entre as estações da memória da banda atual do rádio. A bússola ganhou seta, marcadores e grau magnético."
 }
