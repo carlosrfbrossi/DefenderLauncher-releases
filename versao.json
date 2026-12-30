@@ -1,7 +1,7 @@
 {
-  "versionCode": 39,
-  "versionName": "0.39",
-  "apk": "https://github.com/carlosrfbrossi/DefenderLauncher-releases/releases/download/v0.39/OverlanderLauncher-0.39.apk",
-  "sha256": "e4b123e88e25241039ca273ac205f9ad6f4920124bb655b9710043ed8f5c12ea",
-  "novidades": "A velocidade fica sempre no centro, com a placa do radar no canto. Na Mídia, os botões trocam entre as estações da memória da banda atual do rádio. A bússola ganhou seta, marcadores e grau magnético."
+  "versionCode": 40,
+  "versionName": "0.40",
+  "apk": "https://github.com/carlosrfbrossi/DefenderLauncher-releases/releases/download/v0.40/OverlanderLauncher-0.40.apk",
+  "sha256": "bcbcc5e09a72ab0ce0cc022bbf6487fbaa7f0c1f61987574b7f63c18c55c6468",
+  "novidades": "O painel abre o Radarbot sozinho quando a central liga e volta para a tela inicial. Dá para desligar no Diagnóstico."
 }
