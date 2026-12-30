@@ -1,7 +1,7 @@
 {
-  "versionCode": 41,
-  "versionName": "0.41",
-  "apk": "https://github.com/carlosrfbrossi/DefenderLauncher-releases/releases/download/v0.41/OverlanderLauncher-0.41.apk",
-  "sha256": "7e9e398b81520c349ba5fb3763a2b42ddc02af55d4a9cb9ac2ca5d8bbb89df1e",
-  "novidades": "Nova visão Carro, depois da Navegação: autonomia, consumo, gastos e abastecimentos, ligados à sua planilha."
+  "versionCode": 42,
+  "versionName": "0.42",
+  "apk": "https://github.com/carlosrfbrossi/DefenderLauncher-releases/releases/download/v0.42/OverlanderLauncher-0.42.apk",
+  "sha256": "a7a9446508c8cf82cf3e8e26d595e40cddfaaea84d8a54aea91963eb070bf480",
+  "novidades": "Visão Carro com novo desenho: a silhueta da Defender 110, com contornos de luz, sobre a paisagem escurecida."
 }
