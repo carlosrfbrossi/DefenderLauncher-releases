@@ -1,7 +1,7 @@
 {
-  "versionCode": 42,
-  "versionName": "0.42",
-  "apk": "https://github.com/carlosrfbrossi/DefenderLauncher-releases/releases/download/v0.42/OverlanderLauncher-0.42.apk",
-  "sha256": "a7a9446508c8cf82cf3e8e26d595e40cddfaaea84d8a54aea91963eb070bf480",
-  "novidades": "Visão Carro com novo desenho: a silhueta da Defender 110, com contornos de luz, sobre a paisagem escurecida."
+  "versionCode": 43,
+  "versionName": "0.43",
+  "apk": "https://github.com/carlosrfbrossi/DefenderLauncher-releases/releases/download/v0.43/OverlanderLauncher-0.43.apk",
+  "sha256": "f84bcdcd938fccb3d1d4503307b8200fb83f5f81a8a072cf154fa5550dcd1f52",
+  "novidades": "Botões da Mídia com nova forma de trocar a estação do rádio. O Diagnóstico registra quando os sons começam e param, para investigar a voz do Radarbot cortada."
 }
