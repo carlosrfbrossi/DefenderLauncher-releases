@@ -1,7 +1,7 @@
 {
-  "versionCode": 43,
-  "versionName": "0.43",
-  "apk": "https://github.com/carlosrfbrossi/DefenderLauncher-releases/releases/download/v0.43/OverlanderLauncher-0.43.apk",
-  "sha256": "f84bcdcd938fccb3d1d4503307b8200fb83f5f81a8a072cf154fa5550dcd1f52",
-  "novidades": "Botões da Mídia com nova forma de trocar a estação do rádio. O Diagnóstico registra quando os sons começam e param, para investigar a voz do Radarbot cortada."
+  "versionCode": 44,
+  "versionName": "0.44",
+  "apk": "https://github.com/carlosrfbrossi/DefenderLauncher-releases/releases/download/v0.44/OverlanderLauncher-0.44.apk",
+  "sha256": "1bef3571f7cb94ce0956b8c3f015a7d9d16eedafde6daf31d29da4361e738343",
+  "novidades": "Rádio: os botões da Mídia agora ficam na banda atual. Depois da última estação vem a primeira, e antes da primeira, a última."
 }
