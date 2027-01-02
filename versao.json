@@ -1,7 +1,7 @@
 {
-  "versionCode": 44,
-  "versionName": "0.44",
-  "apk": "https://github.com/carlosrfbrossi/DefenderLauncher-releases/releases/download/v0.44/OverlanderLauncher-0.44.apk",
-  "sha256": "1bef3571f7cb94ce0956b8c3f015a7d9d16eedafde6daf31d29da4361e738343",
-  "novidades": "Rádio: os botões da Mídia agora ficam na banda atual. Depois da última estação vem a primeira, e antes da primeira, a última."
+  "versionCode": 45,
+  "versionName": "0.45",
+  "apk": "https://github.com/carlosrfbrossi/DefenderLauncher-releases/releases/download/v0.45/OverlanderLauncher-0.45.apk",
+  "sha256": "adc088f85fe1a8ad4be0794889c640238b2d1e27ca90c93c54b8b38846f52926",
+  "novidades": "Rádio: novo botão no Diagnóstico, \"Aprender as memórias do rádio\". Depois dele, os botões da Mídia vão direto às estações da banda, em círculo."
 }
